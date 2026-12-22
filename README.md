@@ -5,11 +5,16 @@ speech-in-noise testing with material from the DAST and ECO-DAST corpora of audi
 and audio-visual recordings.
 
 
+## Download ##
+
+* **Version 4.1.1 (recommended):** [Download the zip file](https://github.com/abbiekressner/dast-app/archive/refs/tags/4.1.1.zip). Use this version unless you are helping to test 4.2. If you use ECO-DAST, note that this version scores the words marked as "ignored" in the corpus as ordinary words. This is fixed in version 4.2.
+
+* **Version 4.2 beta 1 (December 2026, for testing only):** [Download the zip file](https://github.com/abbiekressner/dast-app/archive/refs/tags/4.2-beta1.zip) or [see what is new](https://github.com/abbiekressner/dast-app/releases/tag/4.2-beta1). This version has not yet been tested in the lab.
+
+
 ## Installation ##
 
-1. Download this repository using one of the following methods:  
-  * Clone or fork this repository  
-  * Download the contents as a zip file  
+1. Download the version you need (see above) and unzip it. Git users can also clone or fork this repository.
 
 2. Download the desired corpus or corpora:
   * Danish Sentence Test (DAST) Sentences corpus (https://doi.org/10.11583/DTU.24058110)
